@@ -2,13 +2,13 @@
 
 ![PanterSoft Engineering](https://raw.githubusercontent.com/PanterSoft/PanterSoft/main/images/PanterSoft_Banner.png)
 
-**Electronics, firmware and measurement data for your device. From a single source.**
+**Ideas. Engineered to perform.**
 
 [pantersoft.de](https://pantersoft.de/en/) · [info@pantersoft.de](mailto:info@pantersoft.de) · [LinkedIn](https://www.linkedin.com/in/mattes-nico/)
 
 </div>
 
-I am Nico Mattes. With PanterSoft Engineering I work for device and machine manufacturers between Tuttlingen and Lake Constance in southern Germany:
+I am Nico Mattes. With PanterSoft Engineering I develop electronics, firmware and software, from a single module to the complete device:
 
 - **Electronics:** schematics, PCB layout, prototypes and bring-up
 - **Firmware:** microcontrollers and embedded Linux
