@@ -8,12 +8,12 @@
 
 </div>
 
-I am Nico Mattes. With PanterSoft Engineering I develop electronics, firmware and software, from a single module to the complete device:
+I am Nico Mattes. With PanterSoft Engineering I develop software, hardware or both, whatever your project needs:
 
 - **Electronics:** schematics, PCB layout, prototypes and bring-up
 - **Firmware:** microcontrollers and embedded Linux
 - **Test and measurement:** CAN and CAN FD logging, test adapters, small test setups
-- **Software:** desktop, web and mobile applications around the device
+- **Software:** desktop, web and mobile applications built around your workflows
 
 At the Bodensee Racing Team I lead the Autonomous Systems department in Formula Student.
 
